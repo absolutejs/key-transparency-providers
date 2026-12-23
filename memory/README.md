@@ -27,3 +27,9 @@ Never use this provider for production identities.
 The package publishes a version-bound Bun certification report for its limited
 conformance and adversarial lifecycle. It deliberately claims no official IETF
 vectors, cross-implementation behavior, split-view drill, or independent audit.
+
+## Health
+
+This provider has no health checks, and needs none: it is development-only and
+in memory, so nothing fails that the caller doesn't see directly. Use a
+production key transparency provider in production.
